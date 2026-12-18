@@ -85,7 +85,7 @@ npm test               # Vitest only
 
 ## Team
 
-| Name                   | Role                                              |
-|------------------------|---------------------------------------------------|
-| Mohammad Ali Mughal    | Detection engine, scoring, API, tests, deployment |
-| Moeen Ali Abdullah Awan| UI, report, documentation, API collection         |
+| Name                   | Role                                                               |
+|------------------------|--------------------------------------------------------------------|
+| Mohammad Ali Mughal    | Detection engine, scoring, API, tests, deployment                  |
+| Moeen Ali Abdullah Awan| UI, report, documentation, API collection, API testing, deployment |
